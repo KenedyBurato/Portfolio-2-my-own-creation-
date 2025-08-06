@@ -1,0 +1,156 @@
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1E1E1E;
+    color: white; 
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.conteudo__geral {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.links__sociais {
+    text-align: right;
+
+}
+
+
+.links__sociais a {
+    background-color: #3498db;
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    margin: 5px 40px;
+    border-radius: 5px;
+    display: inline-block;
+    transition: background-color 0.3s;
+    font-weight: bold;
+
+
+}
+
+.links__sociais a:hover {
+    background-color: #217dbb;
+}
+
+h1 {
+    font-size: 3.0rem;
+    color: white;
+    margin-bottom: 10px;
+    text-align: center;
+    display: block;
+
+}
+
+h2 {
+    font-size: 1.6rem;
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: white;
+    font-size: 1.7rem;
+    font-weight: 600;
+    text-align: left;
+}
+
+h4 {
+    color: white;
+    text-align: center;
+    font-weight: 500;
+    margin-bottom: 30px;
+
+}
+
+p {
+    text-align: left;
+    max-width: 900px;
+}
+
+ul {
+    color: #ccc;
+    padding-left: 40px;
+    line-height: 1.8;
+    text-align: left;
+    margin-left: 0;
+
+
+}
+
+.nome__intro {
+    display: block;
+    font-size: 3.5rem; 
+    color: #3498db;
+    letter-spacing: 1px;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+    margin-top: 20px;
+}
+
+.intro, 
+.servicos,
+.contato {
+    margin-bottom: 40px;
+}
+
+
+
+header {
+    padding: 20px;
+}
+
+.contato {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.contato ul {
+    margin: 0;
+}
+
+
+.intro {
+    background: #2c2c2c;
+    padding: 40px 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.intro p {
+  margin-top: 20px;
+  text-align: center;
+  color: #ddd;
+}
+
+.bloco__principal {
+  display: flex;
+  justify-content: space-between;
+  align-items: space-around;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.servicos, .contato {
+  flex: 1;
+  min-width: 280px;
+}
